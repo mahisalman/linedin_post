@@ -2,7 +2,7 @@
 
 This project is a **Streamlit-based web application** that uses **LangChain + OpenAI GPT models** to generate professional LinkedIn posts. Users can input a topic and choose a language, and the AI generates high-quality posts in 3–4 paragraphs.
 
----
+![Screenshot](https://github.com/mahisalman/linedin_post/blob/main/Screenshot_9.png)
 
 ## Features
 
